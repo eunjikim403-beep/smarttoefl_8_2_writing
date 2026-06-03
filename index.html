@@ -1,0 +1,550 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOEFL Writing Complete Test 1 2026</title>
+  <style>
+    :root{--green:#0a6f68;--green2:#2f8984;--dark:#073f3c;--line:#cbd6d4;--bg:#bcbcbc;--text:#151515;--good:#247a3b;--bad:#b13f35}
+    *{box-sizing:border-box}
+    body{margin:0;height:100vh;overflow:hidden;background:var(--bg);font-family:Arial,"Malgun Gothic",sans-serif;color:var(--text)}
+    .top{height:66px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 calc((100vw - min(1280px,100vw))/2 + 6px)}
+    .top-brand{font-size:20px;font-weight:900;white-space:nowrap}
+    .top-actions{display:flex;align-items:center;gap:8px}
+    .tool{height:50px;min-width:116px;border:1px solid rgba(255,255,255,.75);border-radius:14px;background:var(--green2);color:#fff;font-size:17px;font-weight:800}
+    .next{height:50px;min-width:118px;border:0;border-radius:14px;background:#fff;color:#08746d;font-size:17px;font-weight:900}
+    .chev{font-size:28px;vertical-align:-2px;margin-left:10px}
+    .wrap{height:calc(100vh - 66px);display:grid;grid-template-rows:34px 1fr;background:#b9b9b9}
+    .subbar{width:min(1280px,100vw);margin:0 auto;background:#fff;border-bottom:1px solid #000;display:flex;align-items:center;gap:16px;padding:0 44px;font-size:18px;font-weight:800}
+    .subbar .sep{height:20px;width:2px;background:#b8b8b8}
+    .panel{width:min(1280px,100vw);height:100%;min-height:0;margin:0 auto;background:#fff;border:1px solid #111;border-top:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+    .timer-row{height:48px;display:flex;align-items:center;justify-content:flex-end;padding:0 34px;font-weight:900;color:var(--dark)}
+    .content{display:grid;grid-template-columns:38% 62%;min-height:0;border-top:1px solid #d8d8d8}
+    .directions{padding:30px 34px;border-right:1px solid #d3d3d3;overflow:auto}
+    .directions h1{font-size:24px;margin:0 0 16px}
+    .directions p{font-size:17px;line-height:1.55;margin:0 0 14px}
+    .note{border:1px solid #bfd2cf;background:#f1f8f7;padding:16px;margin-top:20px;font-size:16px;line-height:1.5}
+    .menu-screen{min-height:0;border-top:1px solid #d8d8d8;padding:46px 54px;overflow:auto}
+    .menu-screen h1{margin:0 0 10px;color:var(--dark);font-size:28px}
+    .menu-screen p{margin:0 0 28px;color:#4f5f61;font-size:17px;line-height:1.5}
+    .type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .type-card{min-height:150px;border:1px solid #9fb9b6;border-radius:8px;background:#fbfdfd;padding:18px;text-align:left;cursor:pointer}
+    .type-card:hover:not(:disabled){border-color:var(--green);background:#f1f8f7}
+    .type-card:disabled{opacity:.55;cursor:default}
+    .type-card strong{display:block;margin-bottom:10px;color:var(--dark);font-size:20px}
+    .type-card span{display:block;color:#526466;font-size:15px;line-height:1.45}
+    .writing-task{display:grid;grid-template-columns:50% 50%;min-height:0;height:100%;border-top:1px solid #d8d8d8;overflow:hidden}
+    .writing-task.stacked{grid-template-columns:1fr;grid-template-rows:minmax(250px,38%) minmax(300px,62%);min-height:0;overflow:hidden}
+    .email-prompt-pane{min-height:0;border-right:1px solid #d3d3d3;background:#fff;padding:34px 38px;overflow:auto}
+    .writing-task.stacked .email-prompt-pane{border-right:0;border-bottom:1px solid #d3d3d3;overflow:auto}
+    .writing-task.stacked .email-card{max-width:none}
+    .writing-task.stacked .typing-pane{min-height:0;padding-top:16px;overflow:hidden}
+    .writing-task.stacked .writing-box{min-height:0;overflow:auto}
+    .writing-task.stacked .email-prompt-pane{padding:18px 28px}
+    .writing-task.stacked h1{font-size:28px;margin-bottom:18px}
+    .writing-task.stacked .email-card{padding:20px 22px;font-size:18px;line-height:1.65}
+    .writing-task.stacked .email-card p{margin-bottom:16px}
+    .writing-task.stacked .email-card ul{margin:10px 0 0}
+    .writing-task.stacked .email-card li{margin:8px 0}
+    .writing-task.stacked .discussion-question{margin-top:18px;padding:18px 20px;font-size:18px;line-height:1.65}
+    .writing-task.stacked .student-posts{grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+    .writing-task.stacked .student-post{padding:14px 16px;font-size:16px;line-height:1.55}
+    .email-prompt-pane h1{margin:0 0 18px;color:var(--dark);font-size:28px}
+    .email-prompt-pane .task-label{display:inline-block;margin-bottom:18px;padding:5px 10px;border-radius:999px;background:#edf7f6;color:var(--green);font-size:14px;font-weight:900}
+    .email-card{border:1px solid #b9d4d1;background:#fbfdfd;border-radius:8px;padding:20px 22px;font-size:18px;line-height:1.65}
+    .email-card p{margin:0 0 16px}
+    .email-card ul{margin:10px 0 0;padding-left:22px}
+    .email-card li{margin:8px 0}
+    .typing-pane{min-height:0;height:100%;padding:28px 30px 18px;display:grid;grid-template-rows:auto minmax(0,1fr);gap:16px;overflow:hidden}
+    .typing-pane h1{margin:0;color:var(--dark);font-size:24px}
+    .typing-pane p{margin:8px 0 0;color:#526466;font-size:16px;line-height:1.5}
+    .email-meta{display:grid;gap:6px;margin-top:12px;font-size:17px}
+    .email-meta strong{color:var(--dark)}
+    .writing-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;color:#526466;font-size:15px;font-weight:800}
+    .local-timer{font-size:18px;color:var(--dark);font-weight:900}
+    .word-count{padding:5px 10px;border:1px solid #bfd2cf;border-radius:999px;background:#edf7f6;color:var(--dark)}
+    .discussion-question{margin-top:18px;padding:18px 20px;border-left:5px solid var(--green);background:#f3f8f7;font-size:18px;line-height:1.65}
+    .student-posts{display:grid;gap:12px;margin-top:18px}
+    .student-post{border:1px solid #d2dfdd;border-radius:8px;background:#fff;padding:14px 16px;font-size:16px;line-height:1.55}
+    .student-post strong{display:block;margin-bottom:6px;color:var(--dark)}
+    .writing-box{width:100%;height:100%;min-height:0;resize:none;border:2px solid #8fa5a2;border-radius:4px;padding:18px;font:18px/1.65 Arial,"Malgun Gothic",sans-serif;color:var(--text);outline:none;overflow:auto}
+    .writing-box:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(10,111,104,.12)}
+    .task{display:grid;grid-template-rows:auto auto auto 1fr auto;min-height:0;padding:28px 30px 18px}
+    .prompt-line{margin-bottom:22px}
+    .question-row{display:flex;gap:18px;align-items:flex-start;font-size:20px;font-weight:900;line-height:1.35}
+    .question-num{min-width:30px;text-align:right}
+    .sentence-frame{margin:34px 0 26px 58px;font-size:20px;font-weight:500;letter-spacing:1px;line-height:1.5}
+    .slash-list{margin-left:58px;font-size:18px;font-weight:500;line-height:1.5}
+    .answer-box{min-height:132px;border:2px solid #8fa5a2;background:#fbfdfd;padding:28px 16px;display:flex;flex-wrap:wrap;align-content:flex-start;align-items:flex-end;gap:16px 12px;font-size:20px;line-height:1.8}
+    .fixed-word{min-height:42px;display:inline-flex;align-items:flex-end;font-weight:500}
+    .slot{min-width:118px;min-height:42px;border-bottom:3px solid #2d3333;display:inline-flex;align-items:flex-end;justify-content:center;padding:0 4px 5px}
+    .slot.empty:after{content:"";display:block;width:100%;height:20px}
+    .word-bank{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+    .chip{min-height:42px;border:1px solid #7e918e;border-radius:3px;background:linear-gradient(#fff,#e9eeee);padding:0 16px;font-size:18px;font-weight:800;cursor:pointer}
+    .chip:hover{border-color:var(--green);background:#eef8f7}
+    .chip.used{opacity:.35;cursor:default}
+    .answer-box .chip{width:100%;min-height:38px;background:#fff;border-color:#687a78;padding:0 8px}
+    .feedback{min-height:32px;margin-top:18px;font-size:18px;font-weight:900}
+    .feedback.good{color:var(--good)}
+    .feedback.bad{color:var(--bad)}
+    .bottom{height:68px;border-top:1px solid #cfd7d5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 24px}
+    .left-buttons{display:flex;gap:10px}
+    .btn{height:40px;min-width:98px;border:1px solid #8ca09d;background:linear-gradient(#fff,#e8eeee);border-radius:3px;font-weight:900}
+    .btn.primary{background:linear-gradient(#168b84,#0a6f68);border-color:#07554f;color:#fff}
+    .btn:disabled{opacity:.45}
+    .review{min-height:0;max-height:calc(100vh - 216px);padding:34px;overflow-y:auto}
+    .review h1{margin:0 0 18px;color:var(--dark)}
+    .finish-screen{min-height:0;border-top:1px solid #d8d8d8;display:grid;place-items:center;text-align:center;padding:40px}
+    .finish-screen h1{margin:0 0 12px;color:var(--dark);font-size:40px}
+    .finish-screen p{margin:0;color:#526466;font-size:18px}
+    .scorebox{display:flex;justify-content:space-between;gap:20px;border:1px solid #b9d4d1;background:#edf7f6;padding:18px 20px;border-radius:8px;margin-bottom:18px}
+    .answer-list{display:grid;gap:8px}
+    .answer-item{display:grid;grid-template-columns:58px 1fr;gap:12px;align-items:start;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:#fff}
+    .answer-item.ok{border-color:#9dccaa;background:#f2fbf4}
+    .answer-item.bad{border-color:#e0a7a0;background:#fff5f3}
+    .answer-q{height:32px;display:grid;place-items:center;border-radius:6px;background:#f1f5f4;font-weight:900;color:#1d3f3c}
+    .answer-item.ok .answer-q{background:#dff2e4;color:var(--good)}
+    .answer-item.bad .answer-q{background:#f7ddd9;color:var(--bad)}
+    .small{font-size:14px;color:#5d686a;margin-top:4px}
+    .hidden{display:none}
+    @media(max-width:820px){body{height:auto;overflow:auto}.content,.writing-task{grid-template-columns:1fr}.directions,.email-prompt-pane{border-right:0;border-bottom:1px solid #d3d3d3}.top{justify-content:center}.subbar{padding:0 18px}.type-grid{grid-template-columns:1fr}.menu-screen{padding:28px 18px}.writing-box{min-height:320px}}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-brand">동성로YBM 스마트토플 김은지 - Complete Test 1</div>
+    <div class="top-actions">
+      <button class="tool" type="button" id="topBackBtn">Back</button>
+      <button class="tool" type="button" id="menuBtn">Menu</button>
+      <button class="next" type="button" id="topNextBtn">Start <span class="chev">&gt;</span></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="subbar"><span>Writing</span><span class="sep"></span><span id="progress">Writing Menu</span></div>
+    <section class="panel">
+      <div class="timer-row" id="timer">Select a type</div>
+      <div class="menu-screen" id="menuArea">
+        <h1>Writing Practice</h1>
+        <p>Choose a writing question type from TOEFL iBT Complete Test 1.</p>
+        <div class="type-grid">
+          <button class="type-card" type="button" id="typeOneBtn">
+            <strong>Task 1</strong>
+            <span>Sentence Arrangement<br>Arrange words and phrases to complete a sentence.</span>
+          </button>
+          <button class="type-card" type="button" id="taskTwoBtn">
+            <strong>Task 2</strong>
+            <span>Write an Email<br>Read the email prompt and type your response.</span>
+          </button>
+          <button class="type-card" type="button" id="taskThreeBtn">
+            <strong>Task 3</strong>
+            <span>Academic Discussion<br>Write a post responding to a professor's question.</span>
+          </button>
+        </div>
+      </div>
+      <div class="content hidden" id="workArea">
+        <article class="directions">
+          <h1>Build a Sentence</h1>
+          <p>Arrange the words and phrases to make a complete and grammatical sentence.</p>
+          <p>One option will not be used. Click a word to add it to your answer. Click a word in your answer to remove it.</p>
+          <div class="note">You may move to the next or previous question while time remains.</div>
+        </article>
+        <section class="task">
+          <div class="prompt-line" id="promptLine">Arrange the sentence.</div>
+          <div class="answer-box" id="answerBox" aria-label="Your sentence"></div>
+          <div class="word-bank" id="wordBank"></div>
+          <div class="feedback" id="feedback"></div>
+        </section>
+      </div>
+      <div class="writing-task hidden" id="taskTwoArea">
+        <section class="email-prompt-pane">
+          <span class="task-label">Task 2</span>
+          <h1>Write an email</h1>
+          <div class="email-card">
+            <p>You will read some information and use the information to write an email. You will have 7 minutes to write the email.</p>
+            <p>You recently bought a printer from an online electronics store, and it worked well for the first few days. However, it began showing persistent errors and now refuses to print even basic documents. You want to contact customer service to explain the situation.</p>
+            <p>Write an email to customer service. In your email, do the following.</p>
+            <ul>
+              <li>Describe the problem you are having with the printer.</li>
+              <li>Explain what you have already tried to fix it.</li>
+              <li>Ask about repair or replacement options.</li>
+            </ul>
+            <p>Write as much as you can and in complete sentences.</p>
+          </div>
+        </section>
+        <section class="typing-pane">
+          <div>
+            <h1>Write an Email</h1>
+            <p>Read the prompt on the left. Type your email response in the box below.</p>
+            <div class="email-meta">
+              <div><strong>To:</strong> Customer Service</div>
+              <div><strong>Subject:</strong> Request for printer repair or replacement</div>
+            </div>
+            <div class="writing-tools">
+              <span class="local-timer" id="taskTwoLocalTimer">7:00</span>
+              <span class="word-count" id="taskTwoCount">0 words</span>
+            </div>
+          </div>
+          <textarea class="writing-box" id="taskTwoAnswer" spellcheck="true"></textarea>
+        </section>
+      </div>
+      <div class="writing-task stacked hidden" id="taskThreeArea">
+        <section class="email-prompt-pane">
+          <span class="task-label">Task 3</span>
+          <h1>Write for an Academic Discussion</h1>
+          <div class="email-card">
+            <p>A professor has posted a question about a topic and students have responded with their thoughts and ideas. Make a contribution to the discussion.</p>
+            <p>You will have 10 minutes to write.</p>
+            <p>Your professor is teaching a class on sociology. Write a post responding to the professor's question.</p>
+            <p>In your response, you should do the following.</p>
+            <ul>
+              <li>Express and support your opinion.</li>
+              <li>Make a contribution to the discussion in your own words.</li>
+            </ul>
+            <p>An effective response will contain at least 100 words.</p>
+            <div class="discussion-question">
+              <strong>Dr. Stingley</strong><br><br>
+              Today, we will look at the trend of temporarily stepping away from digital devices to reduce stress and improve personal interactions. As technology becomes increasingly pervasive, some argue that disconnecting can help regain focus and enhance productivity. Others believe that with proper self-regulation, technology does not have to be overwhelming. What are your thoughts on taking temporary breaks from technology? Do you believe it is beneficial?
+            </div>
+            <div class="student-posts">
+              <div class="student-post">
+                <strong>Lucas</strong>
+                I think taking a break from technology is really beneficial. In my experience, taking breaks from my phone and computer has helped me concentrate better on my studies and feel less stressed overall. It's easy to get caught up in a cycle of constant connectivity, and breaking that cycle can provide a much-needed mental rest.
+              </div>
+              <div class="student-post">
+                <strong>Maya</strong>
+                I believe that instead of completely disconnecting, we should focus on managing our use of technology better. Many people rely on digital tools for work and staying in touch with family, so learning to use technology responsibly might be more realistic than not using it at all.
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="typing-pane">
+          <div>
+            <h1>Academic Discussion</h1>
+            <p>Write your post in response to the professor's question.</p>
+            <div class="writing-tools">
+              <span class="word-count" id="taskThreeCount">0 words</span>
+            </div>
+          </div>
+          <textarea class="writing-box" id="taskThreeAnswer" spellcheck="true"></textarea>
+        </section>
+      </div>
+      <div class="review hidden" id="reviewArea">
+        <h1>&#45813;&#54869;&#51064;</h1>
+        <div class="scorebox">
+          <div><strong>Writing Task 1</strong><br>Sentence Arrangement</div>
+          <div id="scoreText">0 / 10</div>
+        </div>
+        <div class="answer-list" id="answerList"></div>
+      </div>
+      <div class="finish-screen hidden" id="finishArea">
+        <div>
+          <h1>Finish.</h1>
+          <p>Complete Test 1 writing practice is complete.</p>
+        </div>
+      </div>
+      <div class="bottom hidden" id="bottomBar">
+        <div class="left-buttons">
+          <button class="btn" type="button" id="clearBtn">Clear</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const questions=[{"context":"Your presentation received a lot of positive feedback from the audience.","frame":"_____ they mention _____ _____ _____ _____ _____?","words":["did","most","what","part","the","impressed","them"],"answer":["Did","what","part","impressed","them","most"],"fullAnswer":"Did they mention what part impressed them most?"},{"context":"The workshop ended earlier than expected.","frame":"I _____ disappointed _____ _____ _____ _____ _____ _____.","words":["wasn't","already","very tired","I","hotel room","was","feeling","because"],"answer":["wasn't","because","I","was","already","feeling","very tired"],"fullAnswer":"I wasn't disappointed because I was already feeling very tired."},{"context":"Which restaurant did you end up choosing for lunch?","frame":"_____ _____ _____ _____ _____ _____ _____ near campus.","words":["just opened","went","one","last semester","the","that","to","we"],"answer":["We","went","to","the","one","that","just opened"],"fullAnswer":"We went to the one that just opened near campus."},{"context":"Why did the company hire a new consultant?","frame":"_____ needed _____ _____ _____ _____ _____ _____.","words":["marketing","to","the","improve","they","someone","company","strategy","colleague"],"answer":["They","someone","to","improve","the","marketing","strategy"],"fullAnswer":"They needed someone to improve the marketing strategy."},{"context":"Did your roommate say anything before leaving?","frame":"He _____ _____ _____ _____ _____ _____ _____.","words":["me","left","spot","after","to lock","reminded","the door","he"],"answer":["reminded","me","to lock","the door","after","he","left"],"fullAnswer":"He reminded me to lock the door after he left."},{"context":"Where did you buy that backpack?","frame":"_____ _____ _____ _____ _____ _____ _____ to students.","words":["store","offers","from","the","it's","that","I","bought","discounts"],"answer":["It's","from","the","store","that","offers","discounts"],"fullAnswer":"It's from the store that offers discounts to students."},{"context":"What did you think of the guest lecture?","frame":"I'd love to hear _____ _____ _____ _____ _____ _____ _____.","words":["speaker","the","articulate","on","someday","present","topic","another"],"answer":["the","speaker","present","on","another","topic","someday"],"fullAnswer":"I'd love to hear the speaker present on another topic someday."},{"context":"Daniel said he's taking evening classes this semester.","frame":"_____ _____ _____ _____ _____ _____ _____?","words":["know","he","his schedule","do","changed","you","why"],"answer":["Do","you","know","why","he","changed","his schedule"],"fullAnswer":"Do you know why he changed his schedule?"},{"context":"The manager said the meeting was postponed until Friday.","frame":"Was she _____ _____ _____ _____ _____ _____ _____?","words":["clear","it","will","what","about","time","start"],"answer":["clear","about","what","time","it","will","start"],"fullAnswer":"Was she clear about what time it will start?"},{"context":"What would you change if you could rewrite your essay?","frame":"I'd use _____ _____ _____ _____ _____ _____ _____.","words":["better examples","if","I","more","misspellings","time","to edit","had"],"answer":["better examples","if","I","had","more","time","to edit"],"fullAnswer":"I'd use better examples if I had more time to edit."}];
+    const limit=6*60;
+    let remaining=limit;
+    let index=0;
+    let started=false;
+    let done=false;
+    let activeTask='';
+    const responses=questions.map(()=>[]);
+    const timer=document.querySelector('#timer');
+    const progress=document.querySelector('#progress');
+    const menuArea=document.querySelector('#menuArea');
+    const workArea=document.querySelector('#workArea');
+    const reviewArea=document.querySelector('#reviewArea');
+    const finishArea=document.querySelector('#finishArea');
+    const taskTwoArea=document.querySelector('#taskTwoArea');
+    const taskTwoAnswer=document.querySelector('#taskTwoAnswer');
+    const taskTwoCount=document.querySelector('#taskTwoCount');
+    const taskTwoLocalTimer=document.querySelector('#taskTwoLocalTimer');
+    const taskThreeArea=document.querySelector('#taskThreeArea');
+    const taskThreeAnswer=document.querySelector('#taskThreeAnswer');
+    const taskThreeCount=document.querySelector('#taskThreeCount');
+    const bottomBar=document.querySelector('#bottomBar');
+    const answerBox=document.querySelector('#answerBox');
+    const wordBank=document.querySelector('#wordBank');
+    const feedback=document.querySelector('#feedback');
+    const topBackBtn=document.querySelector('#topBackBtn');
+    const clearBtn=document.querySelector('#clearBtn');
+    const topNextBtn=document.querySelector('#topNextBtn');
+    const menuBtn=document.querySelector('#menuBtn');
+    function sentence(parts){return parts.join(' ').replace(/\s+([,.!?])/g,'$1')}
+    function frameTokens(frame){return frame.split(/\s+/).filter(Boolean)}
+    function isBlankToken(token){return /^_____([,.!?])?$/.test(token)}
+    function tokenPunctuation(token){const match=token.match(/^_____([,.!?])$/);return match?match[1]:''}
+    function responseText(i){
+      const q=questions[i];
+      let blankIndex=0;
+      return sentence(frameTokens(q.frame).map(token=>{
+        if(!isBlankToken(token))return token;
+        const word=responses[i][blankIndex];
+        const punctuation=tokenPunctuation(token);
+        blankIndex+=1;
+        return (word||'_____')+punctuation;
+      }));
+    }
+    function correctText(i){return questions[i].fullAnswer||sentence(questions[i].answer)}
+    function normalizeAnswer(text){return text.toLowerCase().replace(/[.?!]/g,'').replace(/\s+/g,' ').trim()}
+    function isCorrect(i){
+      const q=questions[i];
+      if(responses[i].length!==q.answer.length)return false;
+      return q.answer.every((word,pos)=>normalizeAnswer(responses[i][pos]||'')===normalizeAnswer(word));
+    }
+    function timeText(){const m=Math.floor(remaining/60);const s=String(remaining%60).padStart(2,'0');return m+':'+s}
+    function renderTimer(){
+      const text=timeText();
+      timer.textContent=text;
+      if(activeTask==='task2')taskTwoLocalTimer.textContent=text;
+    }
+    function wordCount(text){
+      const words=text.trim().match(/\b[\w']+\b/g);
+      return words?words.length:0;
+    }
+    function renderTaskTwoCount(){
+      const count=wordCount(taskTwoAnswer.value);
+      taskTwoCount.textContent=count+' '+(count===1?'word':'words');
+    }
+    function renderTaskThreeCount(){
+      const count=wordCount(taskThreeAnswer.value);
+      taskThreeCount.textContent=count+' '+(count===1?'word':'words');
+    }
+    function startTypeOne(){
+      if(started)return;
+      started=true;
+      activeTask='task1';
+      menuArea.classList.add('hidden');
+      workArea.classList.remove('hidden');
+      reviewArea.classList.add('hidden');
+      finishArea.classList.add('hidden');
+      taskTwoArea.classList.add('hidden');
+      taskThreeArea.classList.add('hidden');
+      bottomBar.classList.remove('hidden');
+      remaining=limit;
+      renderTimer();
+      render();
+    }
+    function startTaskTwo(){
+      started=true;
+      activeTask='task2';
+      done=false;
+      menuArea.classList.add('hidden');
+      workArea.classList.add('hidden');
+      reviewArea.classList.add('hidden');
+      finishArea.classList.add('hidden');
+      taskTwoArea.classList.remove('hidden');
+      taskThreeArea.classList.add('hidden');
+      bottomBar.classList.remove('hidden');
+      remaining=7*60;
+      renderTimer();
+      progress.textContent='Writing Task 2';
+      topNextBtn.innerHTML='Next <span class="chev">&gt;</span>';
+      topBackBtn.disabled=false;
+      clearBtn.disabled=false;
+      taskTwoAnswer.disabled=false;
+      renderTaskTwoCount();
+      taskTwoAnswer.focus();
+    }
+    function startTaskThree(){
+      started=true;
+      activeTask='task3';
+      done=false;
+      menuArea.classList.add('hidden');
+      workArea.classList.add('hidden');
+      reviewArea.classList.add('hidden');
+      finishArea.classList.add('hidden');
+      taskTwoArea.classList.add('hidden');
+      taskThreeArea.classList.remove('hidden');
+      bottomBar.classList.remove('hidden');
+      remaining=10*60;
+      renderTimer();
+      progress.textContent='Writing Task 3';
+      topNextBtn.innerHTML='Finish <span class="chev">&gt;</span>';
+      topBackBtn.disabled=false;
+      clearBtn.disabled=false;
+      taskThreeAnswer.disabled=false;
+      renderTaskThreeCount();
+      taskThreeAnswer.focus();
+    }
+    function showMenu(){
+      started=false;
+      done=false;
+      activeTask='';
+      index=0;
+      remaining=limit;
+      responses.forEach(answer=>answer.splice(0));
+      menuArea.classList.remove('hidden');
+      workArea.classList.add('hidden');
+      taskTwoArea.classList.add('hidden');
+      taskThreeArea.classList.add('hidden');
+      reviewArea.classList.add('hidden');
+      finishArea.classList.add('hidden');
+      bottomBar.classList.add('hidden');
+      progress.textContent='Writing Menu';
+      timer.textContent='Select a task';
+      taskTwoLocalTimer.textContent='7:00';
+      topNextBtn.innerHTML='Start <span class="chev">&gt;</span>';
+      topBackBtn.disabled=false;
+      clearBtn.disabled=false;
+      topNextBtn.disabled=false;
+      taskTwoAnswer.disabled=false;
+      renderTaskTwoCount();
+      taskThreeAnswer.disabled=false;
+      renderTaskThreeCount();
+    }
+    function render(){
+      const q=questions[index];
+      progress.textContent='Question '+(index+1)+' of '+questions.length;
+      document.querySelector('#promptLine').innerHTML='<div class="question-row"><span class="question-num">'+(index+1)+'.</span><span>'+q.context+'</span></div><div class="sentence-frame">'+q.frame+'</div><div class="slash-list">'+q.words.join(' / ')+'</div>';
+      feedback.textContent='';
+      feedback.className='feedback';
+      topBackBtn.disabled=index===0;
+      topNextBtn.innerHTML=(index===questions.length-1?'Finish':'Next')+' <span class="chev">&gt;</span>';
+      answerBox.innerHTML='';
+      let blankIndex=0;
+      frameTokens(q.frame).forEach(token=>{
+        if(!isBlankToken(token)){
+          const fixed=document.createElement('span');
+          fixed.className='fixed-word';
+          fixed.textContent=token;
+          answerBox.appendChild(fixed);
+          return;
+        }
+        const pos=blankIndex;
+        const punctuation=tokenPunctuation(token);
+        blankIndex+=1;
+        const slot=document.createElement('div');
+        slot.className='slot'+(responses[index][pos]?'':' empty');
+        if(responses[index][pos]){
+          const btn=document.createElement('button');
+          btn.className='chip';
+          btn.type='button';
+          btn.textContent=responses[index][pos];
+          btn.dataset.removePos=String(pos);
+          slot.appendChild(btn);
+        }
+        answerBox.appendChild(slot);
+        if(punctuation){
+          const fixed=document.createElement('span');
+          fixed.className='fixed-word';
+          fixed.textContent=punctuation;
+          answerBox.appendChild(fixed);
+        }
+      });
+      wordBank.innerHTML='';
+      q.words.forEach(word=>{
+        const used=responses[index].filter(w=>w===word).length;
+        const available=q.words.filter(w=>w===word).length;
+        const btn=document.createElement('button');
+        btn.className='chip'+(used>=available?' used':'');
+        btn.type='button';
+        btn.textContent=word;
+        btn.dataset.word=word;
+        btn.disabled=used>=available;
+        wordBank.appendChild(btn);
+      });
+    }
+    function finish(){
+      if(done)return;
+      done=true;
+      const correct=questions.reduce((sum,_,i)=>sum+(isCorrect(i)?1:0),0);
+      workArea.classList.add('hidden');
+      reviewArea.classList.remove('hidden');
+      progress.textContent='Answer Review';
+      timer.textContent='Complete';
+      document.querySelector('#scoreText').textContent=correct+' / '+questions.length;
+      document.querySelector('#answerList').innerHTML=questions.map((q,i)=>{
+        const ok=isCorrect(i);
+        return '<div class="answer-item '+(ok?'ok':'bad')+'"><div class="answer-q">Q'+(i+1)+'</div><div><strong>'+(ok?'Correct':'Incorrect')+'</strong><div class="small">Your: '+(responses[i].length?responseText(i):'-')+'</div><div class="small">Answer: '+correctText(i)+'</div></div></div>';
+      }).join('');
+      topBackBtn.disabled=true;
+      clearBtn.disabled=true;
+      topNextBtn.disabled=false;
+      topNextBtn.innerHTML='Next <span class="chev">&gt;</span>';
+    }
+    function showFinalFinish(){
+      done=true;
+      started=false;
+      activeTask='';
+      menuArea.classList.add('hidden');
+      workArea.classList.add('hidden');
+      taskTwoArea.classList.add('hidden');
+      taskThreeArea.classList.add('hidden');
+      reviewArea.classList.add('hidden');
+      finishArea.classList.remove('hidden');
+      bottomBar.classList.add('hidden');
+      progress.textContent='Finish';
+      timer.textContent='Complete';
+      topBackBtn.disabled=true;
+      topNextBtn.disabled=true;
+      clearBtn.disabled=true;
+    }
+    function goNext(){
+      if(done&&progress.textContent==='Answer Review'){startTaskTwo();return}
+      if(activeTask==='task2'){startTaskThree();return}
+      if(activeTask==='task3'){showFinalFinish();return}
+      if(index>=questions.length-1){finish();return}
+      index+=1;
+      render();
+    }
+    function goBack(){
+      if(activeTask==='task2'){showMenu();return}
+      if(activeTask==='task3'){showMenu();return}
+      if(index>0){index-=1;render()}
+    }
+    topBackBtn.onclick=goBack;
+    clearBtn.onclick=()=>{
+      if(activeTask==='task2'){taskTwoAnswer.value='';renderTaskTwoCount();return}
+      if(activeTask==='task3'){taskThreeAnswer.value='';renderTaskThreeCount();return}
+      responses[index]=[];
+      render();
+    };
+    topNextBtn.onclick=()=>{if(!started)startTypeOne();else goNext()};
+    menuBtn.onclick=showMenu;
+    document.querySelector('#typeOneBtn').onclick=startTypeOne;
+    document.querySelector('#taskTwoBtn').onclick=startTaskTwo;
+    document.querySelector('#taskThreeBtn').onclick=startTaskThree;
+    taskTwoAnswer.addEventListener('input',renderTaskTwoCount);
+    taskThreeAnswer.addEventListener('input',renderTaskThreeCount);
+    answerBox.onclick=(event)=>{
+      const btn=event.target.closest('button[data-remove-pos]');
+      if(!btn)return;
+      responses[index].splice(Number(btn.dataset.removePos),1);
+      render();
+    };
+    wordBank.onclick=(event)=>{
+      const btn=event.target.closest('button[data-word]');
+      if(!btn||btn.disabled)return;
+      const q=questions[index];
+      if(responses[index].length>=q.answer.length){
+        feedback.textContent='The sentence blanks are full. Click a word in the answer box to remove it.';
+        feedback.className='feedback bad';
+        return;
+      }
+      responses[index].push(btn.dataset.word);
+      render();
+    };
+    setInterval(()=>{
+      if(done||!started)return;
+      if(activeTask!=='task1'&&activeTask!=='task2'&&activeTask!=='task3')return;
+      remaining-=1;
+      renderTimer();
+      if(remaining<=0){
+        if(activeTask==='task1')finish();
+        else if(activeTask==='task2')startTaskThree();
+        else if(activeTask==='task3')showFinalFinish();
+      }
+    },1000);
+  </script>
+</body>
+</html>
